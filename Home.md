@@ -2,13 +2,13 @@ Welcome to the TDD_team_meetings wiki!
 # Installation 
  Clone repository
 Command
- - `composer instal`
+ * `composer instal`  
 During installation you be asked to provide parameters to create `"app/config/parameters.yml"` file  
 
 ## PhpStorm plugins
-* [Symfony2 PhpStorm Plugin ](http://symfony2-plugin.espend.de/)
-* * Then go to `Settings>Languages & Frameworks>PHP>Symfony` to `Enable Plugin for this Project`
-* PHP Annotations](https://plugins.jetbrains.com/plugin/7320-php-annotations)
+* [Symfony2 PhpStorm Plugin](http://symfony2-plugin.espend.de/)  
+Then go to `Settings>Languages & Frameworks>PHP>Symfony` to `Enable Plugin for this Project`
+* [PHP Annotations](https://plugins.jetbrains.com/plugin/7320-php-annotations)
 
 ## Database commands 
 * To create the DB- `php ./bin/console doctrine:database:create` 
