@@ -1,6 +1,7 @@
 Welcome to the TDD_team_meetings wiki!
 # Installation 
- Clone repository
+ Clone [this](https://github.com/B00065939/TDD_team_meetings) repository
+
 Command
  * `composer instal`  
 During installation you be asked to provide parameters to create `"app/config/parameters.yml"` file  
